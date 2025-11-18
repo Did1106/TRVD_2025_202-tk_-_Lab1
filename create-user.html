@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Створити анкету - Твій Шанс</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <nav>
+            <a href="index.html" class="logo">Твій Шанс ❤️</a>
+            <ul>
+                <li><a href="index.html">Головна</a></li>
+                <li><a href="about.html">Про нас</a></li>
+                <li><a href="users.html">Пошук</a></li>
+                <li><a href="create-user.html" class="btn btn-create active">Створити анкету</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <div class="container">
+            
+            <form class="entity-form" action="#" method="POST">
+                
+                <div class="page-header">
+                    <h1>Створення нової анкети</h1>
+                </div>
+
+                <div class="form-group">
+                    <label for="username">Ваше ім'я:</label>
+                    <input type="text" id="username" name="username" placeholder="Наприклад, Олена" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="age">Ваш вік:</label>
+                    <input type="number" id="age" name="age" min="18" max="99" placeholder="18" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="city">Місто:</label>
+                    <input type="text" id="city" name="city" placeholder="Наприклад, Київ">
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">Email (для логіну, буде прихований):</label>
+                    <input type="email" id="email" name="email" placeholder="example@mail.com" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Пароль:</label>
+                    <input type="password" id="password" name="password" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="photo">Ваше фото:</label>
+                    <input type="file" id="photo" name="photo" accept="image/*">
+                </div>
+
+                <div class="form-group">
+                    <label for="bio">Про себе:</label>
+                    <textarea id="bio" name="bio" rows="5" placeholder="Напишіть кілька слів про себе..."></textarea>
+                </div>
+
+                <div class="form-actions">
+                    <button type="submit" class="btn btn-create">Створити анкету</button>
+                    <a href="users.html" class="btn btn-cancel">Скасувати</a>
+                </div>
+            </form>
+
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <p>© 2025 Сайт знайомств. Молодий дід корпорейтед.</p>
+    </footer>
+
+</body>
+</html>
